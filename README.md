@@ -186,7 +186,7 @@ The application contains PHP modules for:
 
 ![Smart School Management System - Admin Dashboard](https://fiverr-res.cloudinary.com/image/upload/f_auto,q_auto/v1/attachments/project_item/attachment/7f6d86ba43fd97490ab045f098306117-1798001785269/492f58e9-ded4-4708-ab3a-5613dce24efd.png)   
 
-Recommended screenshots:
+**Login**<br>![Login](screenshots/login.jpg)<br><br>**Student Portal**<br>![Student Portal](screenshots/student-portal.jpg)<br><br>**Teacher Portal**<br>![Teacher Portal](screenshots/teacher-portal.jpg)<br><br>**AI Dashboard**<br>![AI Dashboard](screenshots/ai-dashboard.jpg)<br><br>Recommended screenshots:
 
 - Administrative Dashboard
 - Student Management Interface
