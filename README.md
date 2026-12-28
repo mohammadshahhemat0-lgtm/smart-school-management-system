@@ -184,7 +184,7 @@ The application contains PHP modules for:
 
 ## 10. Screenshots
 
-Screenshots of the application interface will be added here to demonstrate the actual system functionality.
+![Smart School Management System - Admin Dashboard](https://fiverr-res.cloudinary.com/image/upload/f_auto,q_auto/v1/attachments/project_item/attachment/7f6d86ba43fd97490ab045f098306117-1798001785269/492f58e9-ded4-4708-ab3a-5613dce24efd.png)   
 
 Recommended screenshots:
 
